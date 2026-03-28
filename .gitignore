@@ -1,0 +1,18 @@
+# Rust build artifacts
+target/
+**/*.rs.bk
+
+# Cargo lock files for libraries (keep for binaries)
+# Cargo.lock  # keeping this for binaries
+
+# IDE and editor configs
+.cursor/
+.idea/
+.vscode/
+
+# Claude Code local settings
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db
